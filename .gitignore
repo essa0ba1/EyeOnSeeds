@@ -1,0 +1,7 @@
+results/
+deploy_roboflow.py
+__pycache__/
+test_images/
+train-yolo-germination.ipynb
+train_rf_detr_seedvision_2gpu.py
+convert_to_mnn.py
