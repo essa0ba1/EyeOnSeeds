@@ -57,7 +57,7 @@ The Gradio app loads an MNN model from `models/best3.mnn` by default. The valida
 | Germinating | 857 | 1,036 | 0.930 | 0.955 | 0.966 | 0.827 |
 | Germinated | 229 | 248 | 0.788 | 0.871 | 0.878 | 0.733 |
 | Primary root | 538 | 726 | 0.914 | 0.950 | 0.968 | 0.863 |
-| Secondary root | 1,174 | 2,561 | 0.990 | 0.986 | 0.989 | Not included in the supplied log |
+| Secondary root | 1,174 | 2,561 | 0.990 | 0.986 | 0.989 | |
 
 These are validation results for the reported dataset split. They should not be read as evidence that the model will achieve the same performance on images from a different camera, background, lighting setup, seed batch, or acquisition environment. Tests on images outside the original data domain showed that generalization remains an area for improvement.
 
